@@ -57,7 +57,7 @@ def copy_c_h_files(source_dir, target_dir):
 if __name__ == "__main__":
     # 默认路径配置，你可以修改这里，或者通过命令行参数传递
     default_source = "E:\\MATLAB\\STM32_LED_ert_rtw"
-    default_target = "E:\\STM32\\code_folder\\FreeRTOS\\freertos_stm32f103rct6\\App"
+    default_target = "E:\\STM32\\code_folder\\MBD\\App"
 
     if len(sys.argv) == 3:
         src = sys.argv

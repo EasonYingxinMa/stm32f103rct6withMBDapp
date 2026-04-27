@@ -87,8 +87,20 @@ void task1LED4handler(void *pvParameters)
     while(1)
     {
         printf("This is Task1 !\r\n");
-        HAL_GPIO_TogglePin(LED4_GPIO_Port, LED4_Pin);
-        vTaskDelay(500);
+        //HAL_GPIO_TogglePin(LED4_GPIO_Port, LED4_Pin);
+        //写入LED4灯的状态等于MBD生成代码  
+        STM32_LED_step();
+        if(LEDOutput)
+        {
+            HAL_GPIO_WritePin(LED4_GPIO_Port, LED4_Pin,GPIO_PIN_SET);
+        }
+        else
+        {
+            HAL_GPIO_WritePin(LED4_GPIO_Port, LED4_Pin,GPIO_PIN_RESET);
+        }
+
+
+        vTaskDelay(10);
     }
 }
 /* Task2 Handler */
@@ -131,7 +143,7 @@ void task3DeleteHandler(void *pvParameters)
             printf("Task3 priority is %d !\r\n", task3Priority);
             //修改任务优先级
             vTaskPrioritySet(xTask3Handle, task3Priority + 1);
-            printf("Task3 priority is now %l !\r\n", uxTaskPriorityGet(xTask3Handle));
+            printf("Task3 priority is now %d!\r\n", uxTaskPriorityGet(xTask3Handle));
             //挂起调度器
             vTaskSuspendAll();
             printf("挂起了调度器!\r\n");
@@ -147,12 +159,14 @@ void task3DeleteHandler(void *pvParameters)
         {
             printf("No key is pressed !\r\n");
         }
-        usDelay(500000);
+        vTaskDelay(500);
     }
 }
 
 /**
  * @brief This function is called by interrupet service routines to get the key1 preessed status
+ * @parm1 GPIO，
+ * @pram2 key
  */
 void getKeyxPressedStatus(uint16_t GPIOx, uint8_t keyxStatus)
 {

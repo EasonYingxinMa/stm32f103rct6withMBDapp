@@ -27,6 +27,7 @@
 #include "freertos.h"
 #include "task.h"
 #include "freeRTOS_demo.h"
+
 /* USER CODE END Includes */
 
 /* Private typedef -----------------------------------------------------------*/
@@ -93,8 +94,12 @@ int main(void)
   MX_USART1_UART_Init();
   MX_TIM3_Init();
   /* USER CODE BEGIN 2 */
+  
+  STM32_LED_initialize();
   //start tim3
   HAL_TIM_Base_Start_IT(&htim3);
+  //开启PWM
+  HAL_TIM_PWM_Start(&htim3, TIM_CHANNEL_2);
   freeRTOSStart();
   /* USER CODE END 2 */
 

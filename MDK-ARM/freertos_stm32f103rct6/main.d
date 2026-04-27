@@ -44,3 +44,6 @@ freertos_stm32f103rct6\main.o: ../Mid/portable/RVDS/ARM_CM3/portmacro.h
 freertos_stm32f103rct6\main.o: ../Mid/include/mpu_wrappers.h
 freertos_stm32f103rct6\main.o: ../Mid/include/task.h
 freertos_stm32f103rct6\main.o: ../Mid/include/list.h
+freertos_stm32f103rct6\main.o: ../App/STM32_LED.h
+freertos_stm32f103rct6\main.o: ../App/rtwtypes.h
+freertos_stm32f103rct6\main.o: ../App/STM32_LED_types.h
