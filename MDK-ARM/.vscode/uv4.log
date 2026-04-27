@@ -1,0 +1,7 @@
+Load "freertos_stm32f103rct6\\freertos_stm32f103rct6.axf" 
+Erase Done.Programming Done.Verify OK.Application running ...
+<<<<<<< HEAD
+Flash Load finished at 09:30:09
+=======
+Flash Load finished at 16:50:45
+>>>>>>> be4c59d151c6a664bb07680a827591c7dff60749

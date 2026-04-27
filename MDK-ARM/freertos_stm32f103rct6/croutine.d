@@ -1,0 +1,13 @@
+freertos_stm32f103rct6\croutine.o: ..\Mid\croutine.c
+freertos_stm32f103rct6\croutine.o: ../Mid/include/FreeRTOS.h
+freertos_stm32f103rct6\croutine.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h
+freertos_stm32f103rct6\croutine.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+freertos_stm32f103rct6\croutine.o: ../Mid/include/FreeRTOSConfig.h
+freertos_stm32f103rct6\croutine.o: ../Mid/include/projdefs.h
+freertos_stm32f103rct6\croutine.o: ../Mid/include/portable.h
+freertos_stm32f103rct6\croutine.o: ../Mid/include/deprecated_definitions.h
+freertos_stm32f103rct6\croutine.o: ../Mid/portable/RVDS/ARM_CM3/portmacro.h
+freertos_stm32f103rct6\croutine.o: ../Mid/include/mpu_wrappers.h
+freertos_stm32f103rct6\croutine.o: ../Mid/include/task.h
+freertos_stm32f103rct6\croutine.o: ../Mid/include/list.h
+freertos_stm32f103rct6\croutine.o: ../Mid/include/croutine.h

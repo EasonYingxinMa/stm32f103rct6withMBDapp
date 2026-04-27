@@ -1,0 +1,16 @@
+freertos_stm32f103rct6\tasks.o: ..\Mid\tasks.c
+freertos_stm32f103rct6\tasks.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdlib.h
+freertos_stm32f103rct6\tasks.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\string.h
+freertos_stm32f103rct6\tasks.o: ../Mid/include/FreeRTOS.h
+freertos_stm32f103rct6\tasks.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h
+freertos_stm32f103rct6\tasks.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+freertos_stm32f103rct6\tasks.o: ../Mid/include/FreeRTOSConfig.h
+freertos_stm32f103rct6\tasks.o: ../Mid/include/projdefs.h
+freertos_stm32f103rct6\tasks.o: ../Mid/include/portable.h
+freertos_stm32f103rct6\tasks.o: ../Mid/include/deprecated_definitions.h
+freertos_stm32f103rct6\tasks.o: ../Mid/portable/RVDS/ARM_CM3/portmacro.h
+freertos_stm32f103rct6\tasks.o: ../Mid/include/mpu_wrappers.h
+freertos_stm32f103rct6\tasks.o: ../Mid/include/task.h
+freertos_stm32f103rct6\tasks.o: ../Mid/include/list.h
+freertos_stm32f103rct6\tasks.o: ../Mid/include/timers.h
+freertos_stm32f103rct6\tasks.o: ../Mid/include/stack_macros.h

@@ -1,0 +1,15 @@
+freertos_stm32f103rct6\event_groups.o: ..\Mid\event_groups.c
+freertos_stm32f103rct6\event_groups.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdlib.h
+freertos_stm32f103rct6\event_groups.o: ../Mid/include/FreeRTOS.h
+freertos_stm32f103rct6\event_groups.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h
+freertos_stm32f103rct6\event_groups.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+freertos_stm32f103rct6\event_groups.o: ../Mid/include/FreeRTOSConfig.h
+freertos_stm32f103rct6\event_groups.o: ../Mid/include/projdefs.h
+freertos_stm32f103rct6\event_groups.o: ../Mid/include/portable.h
+freertos_stm32f103rct6\event_groups.o: ../Mid/include/deprecated_definitions.h
+freertos_stm32f103rct6\event_groups.o: ../Mid/portable/RVDS/ARM_CM3/portmacro.h
+freertos_stm32f103rct6\event_groups.o: ../Mid/include/mpu_wrappers.h
+freertos_stm32f103rct6\event_groups.o: ../Mid/include/task.h
+freertos_stm32f103rct6\event_groups.o: ../Mid/include/list.h
+freertos_stm32f103rct6\event_groups.o: ../Mid/include/timers.h
+freertos_stm32f103rct6\event_groups.o: ../Mid/include/event_groups.h
