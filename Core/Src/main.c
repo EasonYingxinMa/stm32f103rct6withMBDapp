@@ -95,7 +95,7 @@ int main(void)
   MX_TIM3_Init();
   /* USER CODE BEGIN 2 */
   
-  STM32_LED_initialize();
+  untitled_initialize();
   //start tim3
   HAL_TIM_Base_Start_IT(&htim3);
   //开启PWM

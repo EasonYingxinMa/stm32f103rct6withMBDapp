@@ -3,7 +3,7 @@
 <title>Static Call Graph - [freertos_stm32f103rct6\freertos_stm32f103rct6.axf]</title></head>
 <body><HR>
 <H1>Static Call Graph for image freertos_stm32f103rct6\freertos_stm32f103rct6.axf</H1><HR>
-<BR><P>#&#060CALLGRAPH&#062# ARM Linker, 5060960: Last Updated: Mon Apr 27 21:15:56 2026
+<BR><P>#&#060CALLGRAPH&#062# ARM Linker, 5060960: Last Updated: Thu Apr 30 11:35:10 2026
 <BR><P>
 <H3>Maximum Stack Usage =        176 bytes + Unknown(Cycles, Untraceable Function Pointers)</H3><H3>
 Call chain for Maximum Stack Depth:</H3>
@@ -678,16 +678,6 @@ Global Symbols
 </UL>
 <BR>[Address Reference Count : 1]<UL><LI> startup_stm32f103xb.o(RESET)
 </UL>
-<P><STRONG><a name="[8d]"></a>STM32_LED_initialize</STRONG> (Thumb, 2 bytes, Stack size 0 bytes, stm32_led.o(i.STM32_LED_initialize))
-<BR><BR>[Called By]<UL><LI><a href="#[35]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;main
-</UL>
-
-<P><STRONG><a name="[9f]"></a>STM32_LED_step</STRONG> (Thumb, 70 bytes, Stack size 12 bytes, stm32_led.o(i.STM32_LED_step))
-<BR><BR>[Stack]<UL><LI>Max Depth = 12<LI>Call Chain = STM32_LED_step
-</UL>
-<BR>[Called By]<UL><LI><a href="#[39]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;task1LED4handler
-</UL>
-
 <P><STRONG><a name="[9]"></a>SysTick_Handler</STRONG> (Thumb, 20 bytes, Stack size 8 bytes, stm32f1xx_it.o(i.SysTick_Handler))
 <BR><BR>[Stack]<UL><LI>Max Depth = 40<LI>Call Chain = SysTick_Handler &rArr; xPortSysTickHandler &rArr; xTaskIncrementTick
 </UL>
@@ -769,7 +759,6 @@ Global Symbols
 <LI><a href="#[65]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_TIM_PeriodElapsedCallback
 <LI><a href="#[3b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;task3DeleteHandler
 <LI><a href="#[3a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;task2LED5handler
-<LI><a href="#[39]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;task1LED4handler
 <LI><a href="#[4b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;getKeyxPressedStatus
 <LI><a href="#[89]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;freeRTOSStart
 </UL>
@@ -809,7 +798,7 @@ Global Symbols
 <P><STRONG><a name="[35]"></a>main</STRONG> (Thumb, 60 bytes, Stack size 0 bytes, main.o(i.main))
 <BR><BR>[Stack]<UL><LI>Max Depth = 176<LI>Call Chain = main &rArr; SystemClock_Config &rArr; HAL_RCC_ClockConfig &rArr; HAL_InitTick &rArr; HAL_TIM_Base_Init &rArr; HAL_TIM_Base_MspInit &rArr; HAL_NVIC_SetPriority
 </UL>
-<BR>[Calls]<UL><LI><a href="#[8d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;STM32_LED_initialize
+<BR>[Calls]<UL><LI><a href="#[8d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;untitled_initialize
 <LI><a href="#[80]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;MX_USART1_UART_Init
 <LI><a href="#[7c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;MX_TIM3_Init
 <LI><a href="#[7a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;MX_GPIO_Init
@@ -840,13 +829,12 @@ Global Symbols
 <BR>[Called By]<UL><LI><a href="#[97]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;prvInitialiseNewTask
 </UL>
 
-<P><STRONG><a name="[39]"></a>task1LED4handler</STRONG> (Thumb, 40 bytes, Stack size 0 bytes, freertos_demo.o(i.task1LED4handler))
+<P><STRONG><a name="[39]"></a>task1LED4handler</STRONG> (Thumb, 34 bytes, Stack size 0 bytes, freertos_demo.o(i.task1LED4handler))
 <BR><BR>[Stack]<UL><LI>Max Depth = 56<LI>Call Chain = task1LED4handler &rArr; vTaskDelay &rArr; xTaskResumeAll &rArr; xTaskIncrementTick
 </UL>
 <BR>[Calls]<UL><LI><a href="#[a0]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;vTaskDelay
-<LI><a href="#[9f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;STM32_LED_step
+<LI><a href="#[9f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;untitled_step
 <LI><a href="#[7b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_GPIO_WritePin
-<LI><a href="#[4a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__2printf
 </UL>
 <BR>[Address Reference Count : 1]<UL><LI> freertos_demo.o(i.freeRTOSStart)
 </UL>
@@ -874,6 +862,16 @@ Global Symbols
 </UL>
 <BR>[Address Reference Count : 1]<UL><LI> freertos_demo.o(i.freeRTOSStart)
 </UL>
+<P><STRONG><a name="[8d]"></a>untitled_initialize</STRONG> (Thumb, 2 bytes, Stack size 0 bytes, untitled.o(i.untitled_initialize))
+<BR><BR>[Called By]<UL><LI><a href="#[35]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;main
+</UL>
+
+<P><STRONG><a name="[9f]"></a>untitled_step</STRONG> (Thumb, 72 bytes, Stack size 12 bytes, untitled.o(i.untitled_step))
+<BR><BR>[Stack]<UL><LI>Max Depth = 12<LI>Call Chain = untitled_step
+</UL>
+<BR>[Called By]<UL><LI><a href="#[39]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;task1LED4handler
+</UL>
+
 <P><STRONG><a name="[a2]"></a>usDelay</STRONG> (Thumb, 26 bytes, Stack size 0 bytes, freertos_demo.o(i.usDelay))
 <BR><BR>[Called By]<UL><LI><a href="#[3b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;task3DeleteHandler
 </UL>

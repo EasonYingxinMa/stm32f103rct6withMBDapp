@@ -1,26 +1,26 @@
 /*
- * File: STM32_LED.h
+ * File: untitled.h
  *
- * Code generated for Simulink model 'STM32_LED'.
+ * Code generated for Simulink model 'untitled'.
  *
- * Model version                  : 1.6
+ * Model version                  : 1.7
  * Simulink Coder version         : 24.2 (R2024b) 21-Jun-2024
- * C/C++ source code generated on : Mon Apr 27 17:00:45 2026
+ * C/C++ source code generated on : Wed Apr 29 10:39:55 2026
  *
  * Target selection: ert.tlc
- * Embedded hardware selection: Intel->x86-64 (Windows64)
+ * Embedded hardware selection: ARM Compatible->ARM Cortex-M
  * Code generation objectives: Unspecified
  * Validation result: Not run
  */
 
-#ifndef STM32_LED_h_
-#define STM32_LED_h_
-#ifndef STM32_LED_COMMON_INCLUDES_
-#define STM32_LED_COMMON_INCLUDES_
+#ifndef untitled_h_
+#define untitled_h_
+#ifndef untitled_COMMON_INCLUDES_
+#define untitled_COMMON_INCLUDES_
 #include "rtwtypes.h"
-#endif                                 /* STM32_LED_COMMON_INCLUDES_ */
+#endif                                 /* untitled_COMMON_INCLUDES_ */
 
-#include "STM32_LED_types.h"
+#include "untitled_types.h"
 
 /* Macros for accessing real-time model data structure */
 #ifndef rtmGetErrorStatus
@@ -31,20 +31,16 @@
 #define rtmSetErrorStatus(rtm, val)    ((rtm)->errorStatus = (val))
 #endif
 
-/* Block states (default storage) for system '<Root>' */
-typedef struct {
-  uint8_T is_active_c3_STM32_LED;      /* '<Root>/LED_State' */
-  uint8_T is_c3_STM32_LED;             /* '<Root>/LED_State' */
-  uint8_T temporalCounter_i1;          /* '<Root>/LED_State' */
-} DW_STM32_LED_T;
+/* Exported data define */
+
+/* Definition for custom storage class: Define */
+#define LED_OFF                        true                      /* Referenced by: '<Root>/LEDState' */
+#define LED_ON                         0U                        /* Referenced by: '<Root>/LEDState' */
 
 /* Real-time Model Data Structure */
-struct tag_RTM_STM32_LED_T {
+struct tag_RTM_untitled_T {
   const char_T * volatile errorStatus;
 };
-
-/* Block states (default storage) */
-extern DW_STM32_LED_T STM32_LED_DW;
 
 /*
  * Exported Global Signals
@@ -54,15 +50,21 @@ extern DW_STM32_LED_T STM32_LED_DW;
  * these signals and export their symbols.
  *
  */
-extern uint8_T LEDOutput;              /* '<Root>/Output' */
+extern uint8_T LedOutput;              /* '<Root>/LEDState' */
 
 /* Model entry point functions */
-extern void STM32_LED_initialize(void);
-extern void STM32_LED_step(void);
-extern void STM32_LED_terminate(void);
+extern void untitled_initialize(void);
+extern void untitled_step(void);
+
+/* Exported data declaration */
+
+/* Data with Exported storage */
+extern uint8_T untitled_is_active_c3_untitled;/* '<Root>/LEDState' */
+extern uint8_T untitled_is_c3_untitled;/* '<Root>/LEDState' */
+extern uint16_T untitled_temporalCounter_i1;/* '<Root>/LEDState' */
 
 /* Real-time Model object */
-extern RT_MODEL_STM32_LED_T *const STM32_LED_M;
+extern RT_MODEL_untitled_T *const untitled_M;
 
 /*-
  * These blocks were eliminated from the model due to optimizations:
@@ -84,10 +86,10 @@ extern RT_MODEL_STM32_LED_T *const STM32_LED_M;
  *
  * Here is the system hierarchy for this model
  *
- * '<Root>' : 'STM32_LED'
- * '<S1>'   : 'STM32_LED/LED_State'
+ * '<Root>' : 'untitled'
+ * '<S1>'   : 'untitled/LEDState'
  */
-#endif                                 /* STM32_LED_h_ */
+#endif                                 /* untitled_h_ */
 
 /*
  * File trailer for generated code.

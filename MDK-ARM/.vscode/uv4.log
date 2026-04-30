@@ -1,3 +1,20 @@
-Load "freertos_stm32f103rct6\\freertos_stm32f103rct6.axf" 
-Erase Done.Programming Done.Verify OK.Application running ...
-Flash Load finished at 21:16:03
+*** Using Compiler 'V5.06 update 7 (build 960)', folder: 'C:\Keil_v5\ARM\ARMCC\Bin'
+Build target 'freertos_stm32f103rct6'
+compiling STM32_LED.c...
+"no source": Error:  #5: cannot open source input file "..\App\STM32_LED.c": No such file or directory
+..\App\STM32_LED.c: 0 warnings, 1 error
+compiling gpio.c...
+../Mid/freeRTOS_demo.h(8): error:  #5: cannot open source input file "STM32_LED.h": No such file or directory
+  #include "STM32_LED.h"
+../Core/Src/gpio.c: 0 warnings, 1 error
+compiling freeRTOS_demo.c...
+..\Mid\freeRTOS_demo.h(8): error:  #5: cannot open source input file "STM32_LED.h": No such file or directory
+  #include "STM32_LED.h"
+..\Mid\freeRTOS_demo.c: 0 warnings, 1 error
+compiling main.c...
+../Mid/freeRTOS_demo.h(8): error:  #5: cannot open source input file "STM32_LED.h": No such file or directory
+  #include "STM32_LED.h"
+../Core/Src/main.c: 0 warnings, 1 error
+"freertos_stm32f103rct6\freertos_stm32f103rct6.axf" - 4 Error(s), 0 Warning(s).
+Target not created.
+Build Time Elapsed:  00:00:01

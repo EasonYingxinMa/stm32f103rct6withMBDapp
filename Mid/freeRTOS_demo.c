@@ -86,11 +86,11 @@ void task1LED4handler(void *pvParameters)
 {
     while(1)
     {
-        printf("This is Task1 !\r\n");
+        //printf("This is Task1 !\r\n");
         //HAL_GPIO_TogglePin(LED4_GPIO_Port, LED4_Pin);
         //写入LED4灯的状态等于MBD生成代码  
-        STM32_LED_step();
-        if(LEDOutput)
+        untitled_step();
+        if(LedOutput)
         {
             HAL_GPIO_WritePin(LED4_GPIO_Port, LED4_Pin,GPIO_PIN_SET);
         }
@@ -100,7 +100,7 @@ void task1LED4handler(void *pvParameters)
         }
 
 
-        vTaskDelay(10);
+        vTaskDelay(1);
     }
 }
 /* Task2 Handler */
@@ -114,7 +114,7 @@ void task2LED5handler(void *pvParameters)
     }
 }
 
-/* Task3 Handler */
+/* Task3 Handler */ 
 void task3DeleteHandler(void *pvParameters)
 {
     while(1)

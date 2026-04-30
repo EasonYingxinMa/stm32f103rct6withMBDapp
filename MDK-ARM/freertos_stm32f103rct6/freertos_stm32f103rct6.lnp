@@ -32,7 +32,7 @@
 "freertos_stm32f103rct6\system_stm32f1xx.o"
 "freertos_stm32f103rct6\heap_4.o"
 "freertos_stm32f103rct6\port.o"
-"freertos_stm32f103rct6\stm32_led.o"
+"freertos_stm32f103rct6\untitled.o"
 --library_type=microlib --strict --scatter "freertos_stm32f103rct6\freertos_stm32f103rct6.sct"
 --summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
 --info sizes --info totals --info unused --info veneers
