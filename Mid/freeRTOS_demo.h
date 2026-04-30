@@ -6,6 +6,8 @@
 #include "usart.h"
 #include "main.h"
 #include "untitled.h"
+#include "tim.h"
+#include "stm32f1xx_hal_tim.h"
 
 void freeRTOSStart(void);
 

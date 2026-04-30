@@ -90,14 +90,19 @@ void task1LED4handler(void *pvParameters)
         //HAL_GPIO_TogglePin(LED4_GPIO_Port, LED4_Pin);
         //写入LED4灯的状态等于MBD生成代码  
         untitled_step();
-        if(LedOutput)
-        {
-            HAL_GPIO_WritePin(LED4_GPIO_Port, LED4_Pin,GPIO_PIN_SET);
-        }
-        else
-        {
-            HAL_GPIO_WritePin(LED4_GPIO_Port, LED4_Pin,GPIO_PIN_RESET);
-        }
+        //设置tim2 chanal 2的占空比
+		printf("LedOutput = %d",LedOutput);
+        __HAL_TIM_SET_COMPARE(&htim3, TIM_CHANNEL_2, LedOutput);
+        
+        //LED4灯的状态等于MBD生成代码 
+        // if(LedOutput)
+        // {
+        //     HAL_GPIO_WritePin(LED4_GPIO_Port, LED4_Pin,GPIO_PIN_SET);
+        // }
+        // else
+        // {
+        //     HAL_GPIO_WritePin(LED4_GPIO_Port, LED4_Pin,GPIO_PIN_RESET);
+        // }
 
 
         vTaskDelay(1);
@@ -110,7 +115,7 @@ void task2LED5handler(void *pvParameters)
     {
         printf("This is Task2 !\r\n");
         HAL_GPIO_TogglePin(LED5_GPIO_Port, LED5_Pin);
-        vTaskDelay(500);
+        vTaskDelay(5000);
     }
 }
 

@@ -3,9 +3,9 @@
  *
  * Code generated for Simulink model 'untitled'.
  *
- * Model version                  : 1.7
+ * Model version                  : 1.11
  * Simulink Coder version         : 24.2 (R2024b) 21-Jun-2024
- * C/C++ source code generated on : Wed Apr 29 10:39:55 2026
+ * C/C++ source code generated on : Thu Apr 30 13:28:22 2026
  *
  * Target selection: ert.tlc
  * Embedded hardware selection: ARM Compatible->ARM Cortex-M
@@ -17,18 +17,17 @@
 #include "rtwtypes.h"
 
 /* Named constants for Chart: '<Root>/LEDState' */
-#define untitled_IN_LED_OFF            ((uint8_T)1U)
-#define untitled_IN_LED_ON             ((uint8_T)2U)
+#define untitled_IN_LedDark            ((uint8_T)1U)
+#define untitled_IN_LedLight           ((uint8_T)2U)
 
 /* Exported block signals */
-uint8_T LedOutput;                     /* '<Root>/LEDState' */
+uint16_T LedOutput;                    /* '<Root>/LEDState' */
 
 /* Exported data definition */
 
 /* Data with Exported storage */
 uint8_T untitled_is_active_c3_untitled;/* '<Root>/LEDState' */
 uint8_T untitled_is_c3_untitled;       /* '<Root>/LEDState' */
-uint16_T untitled_temporalCounter_i1;  /* '<Root>/LEDState' */
 
 /* Real-time model */
 static RT_MODEL_untitled_T untitled_M_;
@@ -37,32 +36,33 @@ RT_MODEL_untitled_T *const untitled_M = &untitled_M_;
 /* Model step function */
 void untitled_step(void)
 {
-  /* Chart: '<Root>/LEDState' */
-  if (untitled_temporalCounter_i1 < 511U) {
-    untitled_temporalCounter_i1 = (uint16_T)(int32_T)((int32_T)
-      untitled_temporalCounter_i1 + 1);
-  }
+  int32_T qY;
 
+  /* Chart: '<Root>/LEDState' */
   if (untitled_is_active_c3_untitled == 0U) {
     untitled_is_active_c3_untitled = 1U;
-    untitled_temporalCounter_i1 = 0U;
-    untitled_is_c3_untitled = untitled_IN_LED_ON;
-    LedOutput = ((uint8_T)LED_ON);
-  } else if ((uint32_T)untitled_is_c3_untitled == untitled_IN_LED_OFF) {
-    LedOutput = LED_OFF ? (uint8_T)1 : (uint8_T)0;
-    if (untitled_temporalCounter_i1 >= 500U) {
-      untitled_temporalCounter_i1 = 0U;
-      untitled_is_c3_untitled = untitled_IN_LED_ON;
-      LedOutput = ((uint8_T)LED_ON);
+    untitled_is_c3_untitled = untitled_IN_LedLight;
+    LedOutput = 0U;
+  } else if ((uint32_T)untitled_is_c3_untitled == untitled_IN_LedDark) {
+    if (LedOutput <= 1U) {
+      untitled_is_c3_untitled = untitled_IN_LedLight;
+      LedOutput = 0U;
+    } else {
+      qY = (int32_T)(uint32_T)((uint32_T)LedOutput -
+        /*MW:operator MISRA2012:D4.1 CERT-C:INT30-C 'Justifying MISRA C rule violation'*/
+        /*MW:OvSatOk*/ 1U);
+      if ((int32_T)(uint32_T)((uint32_T)LedOutput - 1U) > (int32_T)LedOutput) {
+        qY = 0;
+      }
+
+      LedOutput = (uint16_T)qY;
     }
+
+    /* case IN_LedLight: */
+  } else if (LedOutput >= 999U) {
+    untitled_is_c3_untitled = untitled_IN_LedDark;
   } else {
-    /* case IN_LED_ON: */
-    LedOutput = ((uint8_T)LED_ON);
-    if (untitled_temporalCounter_i1 >= 500U) {
-      untitled_temporalCounter_i1 = 0U;
-      untitled_is_c3_untitled = untitled_IN_LED_OFF;
-      LedOutput = LED_OFF ? (uint8_T)1 : (uint8_T)0;
-    }
+    LedOutput = (uint16_T)(int32_T)((int32_T)LedOutput + 1);
   }
 
   /* End of Chart: '<Root>/LEDState' */

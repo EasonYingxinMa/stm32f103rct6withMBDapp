@@ -60,8 +60,6 @@ void Error_Handler(void);
 #define KEY2_IT_Pin GPIO_PIN_13
 #define KEY2_IT_GPIO_Port GPIOC
 #define KEY2_IT_EXTI_IRQn EXTI15_10_IRQn
-#define LED4_Pin GPIO_PIN_2
-#define LED4_GPIO_Port GPIOC
 #define LED5_Pin GPIO_PIN_3
 #define LED5_GPIO_Port GPIOC
 #define KEY1_IT_Pin GPIO_PIN_0

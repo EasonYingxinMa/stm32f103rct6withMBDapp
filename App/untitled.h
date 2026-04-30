@@ -3,9 +3,9 @@
  *
  * Code generated for Simulink model 'untitled'.
  *
- * Model version                  : 1.7
+ * Model version                  : 1.11
  * Simulink Coder version         : 24.2 (R2024b) 21-Jun-2024
- * C/C++ source code generated on : Wed Apr 29 10:39:55 2026
+ * C/C++ source code generated on : Thu Apr 30 13:28:22 2026
  *
  * Target selection: ert.tlc
  * Embedded hardware selection: ARM Compatible->ARM Cortex-M
@@ -31,17 +31,11 @@
 #define rtmSetErrorStatus(rtm, val)    ((rtm)->errorStatus = (val))
 #endif
 
-/* Exported data define */
-
-/* Definition for custom storage class: Define */
-#define LED_OFF                        true                      /* Referenced by: '<Root>/LEDState' */
-#define LED_ON                         0U                        /* Referenced by: '<Root>/LEDState' */
-
 /* Real-time Model Data Structure */
 struct tag_RTM_untitled_T {
   const char_T * volatile errorStatus;
 };
-
+ 
 /*
  * Exported Global Signals
  *
@@ -50,7 +44,7 @@ struct tag_RTM_untitled_T {
  * these signals and export their symbols.
  *
  */
-extern uint8_T LedOutput;              /* '<Root>/LEDState' */
+extern uint16_T LedOutput;             /* '<Root>/LEDState' */
 
 /* Model entry point functions */
 extern void untitled_initialize(void);
@@ -61,7 +55,6 @@ extern void untitled_step(void);
 /* Data with Exported storage */
 extern uint8_T untitled_is_active_c3_untitled;/* '<Root>/LEDState' */
 extern uint8_T untitled_is_c3_untitled;/* '<Root>/LEDState' */
-extern uint16_T untitled_temporalCounter_i1;/* '<Root>/LEDState' */
 
 /* Real-time Model object */
 extern RT_MODEL_untitled_T *const untitled_M;
